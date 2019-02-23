@@ -7,3 +7,5 @@ The pieces may only be placed in positions that have at least one player piece i
 Skipping the turn is not allowed.
 
 The turn is finished when the player places his pieces.
+
+The game is won by the player who connects the sides of his color with an uninterrupted chain of pieces of his color. This chain need not be a straight line.

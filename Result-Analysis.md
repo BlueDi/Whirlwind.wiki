@@ -16,3 +16,5 @@ The result of the experience was __100% wins__ for the player with whom the __fi
 As expected: `Heur(medium)` wins `Heur(easy)`, and `Heur(hard)` wins `Heur(easy)` and `Heur(medium)`.
 
 The heuristics created were efficient in obtaining a __better response__.
+
+![results](https://user-images.githubusercontent.com/9451036/53287083-4df04400-376f-11e9-9784-b07066244086.png)

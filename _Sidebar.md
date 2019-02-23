@@ -1,0 +1,12 @@
+[Home](https://github.com/BlueDi/Whirlwind/wiki)
+1. Whirlwind
+    1. [Introduction](https://github.com/BlueDi/Whirlwind/wiki/Introduction)
+    2. [Rules](https://github.com/BlueDi/Whirlwind/wiki/Rules)
+    3. [Heuristics](https://github.com/BlueDi/Whirlwind/wiki/Heuristics)
+2. [Development](https://github.com/BlueDi/Whirlwind/wiki/Development)
+    1. [Game State](https://github.com/BlueDi/Whirlwind/wiki/Game-State)
+    2. [Application Structure](https://github.com/BlueDi/Whirlwind/wiki/Application-Structure)
+    2. [Search Algorithm](https://github.com/BlueDi/Whirlwind/wiki/Search-Algorithm)
+3. [Experiences](https://github.com/BlueDi/Whirlwind/wiki/Experiences)
+4. [Result Analysis](https://github.com/BlueDi/Whirlwind/wiki/Result-Analysis)
+5. [Conclusions](https://github.com/BlueDi/Whirlwind/wiki/Conclusions)
